@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_blue">#1565C0</color>
+    <color name="primary_dark">#003C8F</color>
+    <color name="accent_teal">#00897B</color>
+    <color name="bg_light">#F5F7FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+    <color name="status_pass">#16A34A</color>
+    <color name="status_fail">#DC2626</color>
+</resources>

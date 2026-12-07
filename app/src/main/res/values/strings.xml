@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SCOREQUIZ</string>
+    <string name="nav_calc">Calculator</string>
+    <string name="nav_history">Saved Result</string>
+    <string name="nav_about">About</string>
+    <string name="copyright_text">© 2026 All Rights Reserved. Developed for ICT602.</string>
+</resources>
