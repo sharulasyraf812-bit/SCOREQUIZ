@@ -95,3 +95,51 @@ SCOREQUIZ/
 │           │       └── themes.xml
 │           └── AndroidManifest.xml
 └── README.md
+```
+
+---
+
+## Setup & Installation Guide
+
+### Option 1: Direct APK Installation (Android Device)
+1. Download the latest release APK directly from GitHub Releases:  
+   [Download SCOREQUIZ.apk (v1.0)](https://github.com/sharulasyraf812-bit/SCOREQUIZ/releases/download/v1.0/SCOREQUIZ.apk)
+2. Open the downloaded `SCOREQUIZ.apk` file on your Android smartphone (**Android 7.0 / API 24 or higher**).
+3. If prompted by Android security settings, enable **Allow from this source** under **Install unknown apps**, then tap **Install**.
+
+### Option 2: Run from Source Code (Android Studio)
+1. Clone this repository or extract `SCOREQUIZ.zip`:
+   ```bash
+   git clone https://github.com/sharulasyraf812-bit/SCOREQUIZ.git
+   ```
+2. Open **Android Studio**, select **Open**, and choose the `SCOREQUIZ` root folder.
+3. Wait for Gradle sync and dependency resolution to finish.
+4. Select a physical Android device or emulator (e.g., Pixel 8 API 34+) and click **Run (`▶`)**.
+
+---
+
+## Screenshots
+
+| Dashboard (Calculator) | Saved Records (History) | Developer Profile (About) |
+| :---: | :---: | :---: |
+| <img width="576" height="1280" alt="photo_1_2026-12-07_23-50-42" src="https://github.com/user-attachments/assets/764a0631-6104-478a-83b8-58ca63bdcabd" />
+ | <img width="576" height="1280" alt="photo_2_2026-12-07_23-50-42" src="https://github.com/user-attachments/assets/b67ca207-3a9d-4b18-9f02-45e9e01bc157" />
+ | <img width="576" height="1280" alt="photo_3_2026-12-07_23-50-42" src="https://github.com/user-attachments/assets/1b61a31b-6f10-47a5-8665-4d2f69880d7a" />
+ |
+
+---
+
+## Known Limitations
+* **Fixed Grading Scale:** Uses standard 5-tier letter grading (`A`, `B`, `C`, `D`, `F`) and fixed `50%` / `40%` passing thresholds without custom course weightage settings.
+* **Single-Assessment Evaluation:** Calculates individual quiz or exam percentages rather than aggregating multiple assessments into a final course carry-mark.
+* **Local-Only Storage:** Saved records are stored locally via `SharedPreferences` and are cleared if the user uninstalls the app or clears app storage.
+
+---
+
+## Developer Information
+* **Name:** Muhammad Sharul Asyraf Bin Suriami
+* **Student ID:** 2025243922
+* **Group:** T5CS2703B2
+* **Programme:** CS270 — Bachelor of Computer Science (Hons.) Mobile Computing
+* **Institution:** Universiti Teknologi MARA (UiTM)
+* **GitHub Repository:** [https://github.com/sharulasyraf812-bit/SCOREQUIZ](https://github.com/sharulasyraf812-bit/SCOREQUIZ)
