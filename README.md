@@ -95,16 +95,3 @@ SCOREQUIZ/
 │           │       └── themes.xml
 │           └── AndroidManifest.xml
 └── README.md
-
-## Setup & Installation Guide
-
-### Option 1: Direct APK Installation (Android Device)
-1. Download the latest release APK directly from GitHub Releases:  
-   [Download SCOREQUIZ.apk (v1.0)](https://github.com/sharulasyraf812-bit/SCOREQUIZ/releases/download/v1.0/SCOREQUIZ.apk)
-2. Open the downloaded `SCOREQUIZ.apk` file on your Android smartphone (**Android 7.0 / API 24 or higher**).
-3. If prompted by Android security settings, enable **Allow from this source** under **Install unknown apps**, then tap **Install**.
-
-### Option 2: Run from Source Code (Android Studio)
-1. Clone this repository or extract `SCOREQUIZ.zip`:
-   ```bash
-   git clone [https://github.com/sharulasyraf812-bit/SCOREQUIZ.git](https://github.com/sharulasyraf812-bit/SCOREQUIZ.git)
